@@ -1,0 +1,10 @@
+openapi: 3.0.0
+info:
+  version: 0.0.1
+  title: Document containing referenced path definitions
+paths:
+  /include:
+    $ref: "inline.yml#/paths/~1include"
+
+  /exclude:
+    $ref: "inline.yml#/paths/~1exclude"

@@ -1,0 +1,27 @@
+openapi: 3.0.0
+info:
+  version: 0.0.1
+  title: Document containing inline path definitions
+paths:
+  /include:
+    get:
+      operationId: include
+      responses:
+        default:
+          $ref: "#/components/responses/DefaultResponse"
+
+  /exclude:
+    get:
+      operationId: exclude
+      responses:
+        default:
+          $ref: "#/components/responses/DefaultResponse"
+
+components:
+  responses:
+    DefaultResponse:
+      description: Example response
+      content:
+        text/plain:
+          schema:
+            type: string
