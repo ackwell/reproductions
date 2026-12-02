@@ -1,0 +1,42 @@
+openapi: 3.0.0
+info:
+  version: 0.0.1
+  title: Reproduction schema
+components:
+  schemas:
+    NestedObject:
+      type: object
+      properties:
+        test:
+          oneOf:
+            - $ref: "#/components/schemas/TargetOne"
+            - $ref: "#/components/schemas/TargetTwo"
+          discriminator:
+            propertyName: type
+            mapping:
+              one: "#/components/schemas/TargetOne"
+              two: "#/components/schemas/TargetTwo"
+
+    NestedArray:
+      type: array
+      items:
+        oneOf:
+          - $ref: "#/components/schemas/TargetOne"
+          - $ref: "#/components/schemas/TargetTwo"
+        discriminator:
+          propertyName: type
+          mapping:
+            one: "#/components/schemas/TargetOne"
+            two: "#/components/schemas/TargetTwo"
+
+    TargetOne:
+      type: object
+      properties:
+        keyOne:
+          type: string
+
+    TargetTwo:
+      type: object
+      properties:
+        keyTwo:
+          type: string
