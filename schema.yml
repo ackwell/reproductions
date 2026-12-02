@@ -1,0 +1,36 @@
+openapi: 3.0.0
+info:
+  version: 0.0.1
+  title: Reproduction schema
+components:
+  schemas:
+    SimpleMapSource:
+      type: object
+      additionalProperties: { $ref: "#/components/schemas/TargetOne" }
+
+    IntersectionMapSource:
+      type: object
+      additionalProperties:
+        type: object
+        allOf:
+          - { $ref: "#/components/schemas/TargetOne" }
+          - { $ref: "#/components/schemas/TargetTwo" }
+
+    FlattenedMapSource:
+      type: object
+      additionalProperties:
+        type: object
+        allOf:
+          - { $ref: "#/components/schemas/TargetOne" }
+
+    TargetOne:
+      type: object
+      properties:
+        keyOne:
+          type: string
+
+    TargetTwo:
+      type: object
+      properties:
+        keyTwo:
+          type: string

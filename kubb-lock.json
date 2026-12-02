@@ -1,0 +1,17 @@
+{
+  "lockfileVersion": 1,
+  "inputs": {
+    "output": {
+      "hash": "b1ae75799fa5d2d2260d2852a1e01d5af736a37e0d97add8b3f39f98055ed554",
+      "sources": [
+        "schema.yml"
+      ]
+    }
+  },
+  "files": {
+    "output/schema.ts": {
+      "source": "57b45c7d8e228a9aabd5292275aa11bdafd7483ed286296f735aa512d6124ef2",
+      "output": "220152d9f12876d8fc610076ffbc36c9c1ffa3e0ea1e929fc540a0f1db73a621"
+    }
+  }
+}
