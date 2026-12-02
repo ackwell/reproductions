@@ -1,0 +1,26 @@
+{
+  "name": "kubb-unnamed-refs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "generate": "kubb generate --no-lockfile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ackwell/reproductions.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ackwell/reproductions/issues"
+  },
+  "homepage": "https://github.com/ackwell/reproductions#readme",
+  "devDependencies": {
+    "@kubb/adapter-oas": "^5.33.1",
+    "@kubb/plugin-ts": "^6.0.10",
+    "kubb": "^5.33.1"
+  }
+}

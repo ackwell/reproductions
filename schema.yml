@@ -1,0 +1,31 @@
+openapi: 3.0.0
+info:
+  version: 0.0.1
+  title: Reproduction schema
+components:
+  schemas:
+    Union:
+      oneOf:
+        - $ref: "#/components/schemas/IntermediaryOne"
+        - $ref: "#/components/schemas/IntermediaryTwo"
+      discriminator:
+        propertyName: type
+        mapping:
+          one: "#/components/schemas/IntermediaryOne"
+          two: "#/components/schemas/IntermediaryTwo"
+
+    IntermediaryOne:
+      allOf:
+        - $ref: "#/components/schemas/Target"
+        - required:
+            - value
+
+    IntermediaryTwo:
+      allOf:
+        - $ref: "#/components/schemas/Target"
+
+    Target:
+      type: object
+      properties:
+        value:
+          type: string
